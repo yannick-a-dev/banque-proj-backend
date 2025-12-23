@@ -30,4 +30,7 @@ public class ArchiveRecord {
 
     @Column(nullable = false)
     private LocalDateTime archivedAt;
+
+    @Version
+    private Long version;
 }
